@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="A little after-hours arcade: 300 browser-playable challenges, made for the open web.">
+  <title>NOCTURNE — After-hours Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="brand-mark">N</span> NOCTURNE<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation"><a class="active" href="index.html">Arcade</a><a href="#wave">Wave</a><a href="credits.html">Credits</a></nav>
+    <a class="top-cta" href="#library">Enter the arcade <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> THE INTERNET, AFTER DARK</p>
+        <h1>Find your<br><em>next little obsession.</em></h1>
+        <p class="hero-description">A lovingly made corner of the open web. Pick a challenge, press play, and let the rest of the night disappear.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#library">Explore the arcade <span>↓</span></a><span class="micro-note">300 browser-playable challenges</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract midnight arcade artwork">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="arcade-card"><div class="arcade-card-top"><span>NO. 004</span><span>HIGH SCORE&nbsp; 8,420</span></div><div class="arcade-sun"></div><div class="arcade-horizon"></div><div class="arcade-card-bottom"><span>AFTERGLOW RUN</span><span>PRESS PLAY ↗</span></div></div>
+        <div class="art-caption">VOL. 01 &nbsp;—&nbsp; THE MIDNIGHT COLLECTION</div>
+      </div>
+      <div class="hero-foot"><span>INDEPENDENTLY BUILT FOR THE OPEN WEB</span><span>SCROLL TO WANDER &nbsp; ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Arcade categories"><div>QUICK PLAY <i>✳</i> NO DOWNLOADS <i>✳</i> MADE FOR THE BROWSER <i>✳</i> TAKE A BREATH <i>✳</i> QUICK PLAY <i>✳</i> NO DOWNLOADS <i>✳</i></div></section>
+
+    <section class="library section-wrap" id="library">
+      <div class="section-heading"><div><p class="eyebrow">A CURATED LITTLE UNIVERSE</p><h2>The arcade<span class="gold">,</span> at your pace.</h2></div><p class="section-aside">Four original, lightweight games.<br>Three hundred ways to play them.</p></div>
+      <div class="filters"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Find your next favorite…" aria-label="Search games"><kbd>/</kbd></label><div class="filter-buttons" id="filters"><button class="filter active" data-filter="all">All <span>300</span></button><button class="filter" data-filter="reflex">Reflex</button><button class="filter" data-filter="puzzle">Puzzle</button><button class="filter" data-filter="arcade">Arcade</button><button class="filter" data-filter="classic">Classics</button></div></div>
+      <div class="results-line"><span id="result-count">300 CHALLENGES</span><span>SELECT A CARD TO PLAY &nbsp; ↗</span></div>
+      <div class="game-grid" id="game-grid" aria-live="polite"></div>
+      <div class="pagination-note">YOU'VE REACHED THE END OF THIS LITTLE UNIVERSE. <span>✦</span></div>
+    </section>
+
+    <section class="wave-section" id="wave"><div class="wave-inner"><div class="wave-symbol">〰</div><div><p class="eyebrow">THE OPEN-WEB DESK</p><h2>Take the scenic route.</h2><p>No proxy tricks, no promise of getting around school or workplace filters. Wave is a small set of direct links to public game and web destinations—if a network blocks a site, follow its rules and ask its administrator for access.</p><div class="wave-links"><a href="https://itch.io/games/html5" target="_blank" rel="noopener noreferrer">itch.io HTML5 games <span>↗</span></a><a href="https://www.lexaloffle.com/bbs/" target="_blank" rel="noopener noreferrer">Lexaloffle BBS <span>↗</span></a><a href="https://github.com/topics/html5-game" target="_blank" rel="noopener noreferrer">Open-source games <span>↗</span></a></div></div></div></section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="index.html"><span class="brand-mark">N</span> NOCTURNE<span class="wordmark-dot">.</span></a><span>A small arcade for the open web.</span><a href="credits.html">Credits & notes ↗</a><span class="copyright">© <span id="year"></span> NOCTURNE</span></footer>
+</body>
+</html>
